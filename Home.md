@@ -1,1 +1,1 @@
-Welcome to the JumpKingPlus wiki!
+Welcome to the **JumpKingPlus** wiki!
